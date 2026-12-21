@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0A14</color>
+    <color name="bg_mid">#10102A</color>
+    <color name="bg_dark2">#1B0B2E</color>
+    <color name="neon_cyan">#00F0FF</color>
+    <color name="neon_pink">#FF2BD6</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="text_primary">#EAEAFF</color>
+    <color name="text_secondary">#9A9AC0</color>
+    <color name="glass_fill">#1AFFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="input_fill">#4D000000</color>
+    <color name="input_stroke">#8000F0FF</color>
+</resources>
